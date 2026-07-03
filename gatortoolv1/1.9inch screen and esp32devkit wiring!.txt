@@ -1,0 +1,11 @@
+tft screen gnd -gnd vcc 3v scl  d 18 sda  d23 red  d4 dc  d12 cs d 15 blk 3v. buttons up gnd gnd other leg 10k resistor  10k resistor 1 side 3v 2nd side d34  butond down same but resistor into d 35 next ch p2 into vn 3rd into gnd next nrf nRF24        ESP32
+GND    →     GND
+VCC    →     3.3V
+CE     →     GPIO4
+CSN    →     GPIO15
+SCK    →     GPIO18
+MOSI   →     GPIO23
+MISO   →     GPIO19
+IRQ    →     (nothing) 
+
+and capacitor Long Leg (Positive): Connect this to the positive voltage source (\(V_{CC}\), + rail, or the signal line).Short Leg (Negative): Connect this to the ground (GND, - rail, or common return).
